@@ -11,4 +11,5 @@ I have faced an issue in doing Co-reference resolution. I have tried to install 
 
 Google Colab: https://colab.research.google.com/drive/10zAOYWZrNTzEo3RmDdvGmFqhmmI6Zdp3#scrollTo=GfhpxSPLQZDe
 Git hub: https://github.com/AdityaPrasadYarlagadda/kdm_lab2/
+YouTube:https://youtu.be/Nr2YhICs4a4
 
